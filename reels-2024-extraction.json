@@ -1,0 +1,1297 @@
+{
+  "reels": [
+    {
+      "shortCode": "DACus4Ws4Vw",
+      "views": 1631601,
+      "durationSec": 57.566,
+      "hook_verbatim": "ผมเคยลดน้ำหนัก 10 กิโลเพื่อลงแข่งกีฬาบราซิลเลียนจิจิสุ ช่วงนั้นกินเมนูนี้ทุกวันเลยเพราะมันทำง่ายมาก",
+      "hook_type": "credentialed-confession cold-open (personal stake → 'I did this myself')",
+      "beats": [
+        "Opens with personal weight-cut story tied to a hard sport (credibility)",
+        "Immediate signature invite 'มานี่เลยเดี๋ยวทำให้ดู' = move into a live demo",
+        "Walks the meal-prep build step-by-step (protein sources, veg, dressing)",
+        "Soft product placement (Kewpie salad cream) woven into the demo, not bolted on",
+        "Closer flips to a casual aside for non-dieters: 'ใครไม่ได้กำลังลดความอ้วนก็จัดไป'"
+      ],
+      "gems": [
+        "มานี่เลยเดี๋ยวทำให้ดู",
+        "ใครไม่ได้กำลังลดความอ้วนก็จัดไป"
+      ],
+      "devices": [
+        {"name": "authority-via-lived-experience", "evidence": "ผมเคยลดน้ำหนัก 10 กิโลเพื่อลงแข่งกีฬาบราซิลเลียนจิจิสุ"},
+        {"name": "show-don't-tell demo invite", "evidence": "มานี่เลยเดี๋ยวทำให้ดู"},
+        {"name": "permission-granting closer", "evidence": "ใครไม่ได้กำลังลดความอ้วนก็จัดไป"},
+        {"name": "engagement-bait in caption (comment 'ทำอีก')", "evidence": "ถ้าอยากให้แชร์เมนูอีก เม้นมานะว่า 'ทำอีก'"}
+      ],
+      "code_switch": "Thai throughout; loanwords มิลล์เพรป (meal-prep) used naturally as fitness jargon",
+      "why_worked": "INFERENCE: lived-experience credibility + live demo + a low-friction recipe people screenshot = high save/share; her single biggest hit."
+    },
+    {
+      "shortCode": "C5GM0JqJNqc",
+      "views": 886502,
+      "durationSec": 48.466,
+      "hook_verbatim": "คุณอายุเท่าไหร่ ในข้อมูลอะไรมาหลายปี มันไม่น่าตาแบบนี้",
+      "hook_type": "third-party-interview frame (someone else asks the question on camera)",
+      "beats": [
+        "Drops into the MIDDLE of a real interview — an off-camera host (พี่ดู๋) interrogates her age/looks",
+        "Reveal of actual age (38) vs perceived (20-something) as the dissonance payoff",
+        "Pivots the 'what do you eat?' question into a broader thesis: it's lifestyle + genetics, not just food",
+        "Detours into a fresh bruise on camera → BJJ tangent (humanizing, off-script feel)"
+      ],
+      "gems": [
+        "กินอะไรอ่ะน้อง",
+        "โดนอะไรมาครับ"
+      ],
+      "devices": [
+        {"name": "borrowed-authority via interviewer", "evidence": "พี่ดู๋ถาม: ทำยังไงให้หน้าเด็ก?"},
+        {"name": "age-reveal dissonance", "evidence": "ผมว่าให้เล่นเป็นเด็กจบมหาวิทยาลัยได้เลย ซึ่งน่าจะ 20 กว่า ปีนี้ 38"},
+        {"name": "expectation-subversion (answer isn't the obvious 'food')", "evidence": "คนถามว่ากินอะไร จริงๆมันเป็นตัวแปลหนึ่ง ... แต่ว่าผมว่ามันเป็นที่การใช้ชีวิต"}
+      ],
+      "code_switch": "Thai throughout",
+      "why_worked": "INFERENCE: the interview frame outsources the bragging to a third party, and a concrete age-reveal is an instantly shareable 'wait, what?' moment."
+    },
+    {
+      "shortCode": "C-2a5ZTPmqK",
+      "views": 628804,
+      "durationSec": 56.5,
+      "hook_verbatim": "ถ้าบอกว่าเฟรนไฟไม่ได้อ้วน คนที่เกลียดอาหารแต่รูปต้องเกลียดคลิปนี้แน่เลย",
+      "hook_type": "call-out-the-hater preframe (name the group who'll hate this)",
+      "beats": [
+        "Predicts a specific group will hate the video → preloads tribal tension",
+        "Signature invite 'มานี่เลย เดี๋ยวเล่าให้ฟัง'",
+        "Lays out a real study (165 people, 3 groups, equal calories)",
+        "Asks the audience to predict the result → open loop",
+        "Twist: no difference between groups",
+        "Then UNDERCUTS his own study — flags the funding source as a gotcha: 'อย่าบอกใครนะว่าทุนสนับสนุนงานวิจัยนี้มาจากกลุ่มอุตสาหกรรมมันฝรั่ง'"
+      ],
+      "gems": [
+        "มานี่เลย เดี๋ยวเล่าให้ฟัง",
+        "และอย่าบอกใครนะว่าทุนสนับสนุนงานวิจัยนี้มาจากกลุ่มอุตสาหกรรมมันฝรั่ง"
+      ],
+      "devices": [
+        {"name": "calling-out-a-target-group", "evidence": "คนที่เกลียดอาหารแต่รูปต้องเกลียดคลิปนี้แน่เลย"},
+        {"name": "audience prediction prompt (open loop)", "evidence": "ผ่านไป 30 วันให้ถามว่ากลุ่มไหนอ้วนกว่ากัน"},
+        {"name": "self-undercutting twist (debunk the very evidence he just gave)", "evidence": "ทุนสนับสนุนงานวิจัยนี้มาจากกลุ่มอุตสาหกรรมมันฝรั่ง"},
+        {"name": "comment-trigger 'ชห' in caption", "evidence": "ดูให้จบแล้วเม้นมา ว่า ชห"}
+      ],
+      "code_switch": "Thai; เฟรนไฟ (french fries) loanword",
+      "why_worked": "INFERENCE: she teaches you to believe a study, then teaches you to distrust it — the double-twist makes you feel smart and primed to argue in comments."
+    },
+    {
+      "shortCode": "DAZ9_wyygpR",
+      "views": 483334,
+      "durationSec": 47.16,
+      "hook_verbatim": "คนรักสุขภาพคือจริงๆต้องเลิกเล่าอย่างเดียวป่ะ ถ้าเอาหลักฐานจริงๆเลยเนี่ยการกินเล่าไม่ดีต่อสุขภาพแน่ๆ",
+      "hook_type": "concede-then-complicate (admit the obvious truth, then add nuance)",
+      "beats": [
+        "Two-person casual conversation format (guest + her)",
+        "Concedes the boring true answer first (alcohol is bad)",
+        "Reframes to the interesting question: frequent-small vs rare-large?",
+        "Poses it as a quiz to the guest → audience plays along",
+        "Reveals the counterintuitive answer with a body-metabolism explainer"
+      ],
+      "gems": [
+        "ลองนึกภาพ",
+        "อันนั้นคือเริ่มอันตราย"
+      ],
+      "devices": [
+        {"name": "quiz-the-guest (proxy for quizzing viewer)", "evidence": "คิดว่าอันไหนที่ส่งผลเสียต่อสุขภาพกว่า"},
+        {"name": "counterintuitive reveal", "evidence": "กินน้อยๆแต่บ่อยเนี่ยอาจจะปลอดภัยกว่ากินเยอะๆวันละนานๆที"},
+        {"name": "imagine-this visualization", "evidence": "ลองนึกภาพในแอลกอฮอร์เข้าไปในร่างกายเรา"}
+      ],
+      "code_switch": "Thai base with English caption ('How to consume alcohol like a health consicous individual'); Metabolize used inline",
+      "why_worked": "INFERENCE: conceding the obvious disarms defensiveness, then the frequency twist gives a usable takeaway worth tagging a drinking buddy."
+    },
+    {
+      "shortCode": "C5N-8wTp3CC",
+      "views": 459865,
+      "durationSec": 52.9,
+      "hook_verbatim": "ถ้าคุณอยากแรงเยอะ สิ่งแรกที่คุณควรทำไม่ใช่การไปยกเวทย์หนักๆ แต่ต้องถามตัวเองก่อนว่าจะแรงเยอะไปทำไม",
+      "hook_type": "negate-the-obvious-first-move (you think it's X; it's not X)",
+      "beats": [
+        "Hook removes the expected answer ('not lifting heavy')",
+        "Reframes around goal-clarity before method",
+        "Demos a self-invented exercise as proof of bespoke training",
+        "Gives a concrete prescription (4-6 reps, 2-3 min rest, 3-6 months)",
+        "REQUESTED BY social proof in caption"
+      ],
+      "gems": [
+        "แต่ต้องถามตัวเองก่อนว่าจะแรงเยอะไปทำไม",
+        "ลองดูครับ"
+      ],
+      "devices": [
+        {"name": "pattern-interrupt on expected advice", "evidence": "สิ่งแรกที่คุณควรทำไม่ใช่การไปยกเวทย์หนักๆ"},
+        {"name": "REQUESTED BY social proof", "evidence": "REQUESTED BY: @m_worapong @wxchz_chi"},
+        {"name": "authority-via-original-method", "evidence": "ผมคิดท่าฝึกขึ้นมาเอง"}
+      ],
+      "code_switch": "Thai; BJJ / deadlift loanwords",
+      "why_worked": "INFERENCE: 'the first thing isn't what you think' is a clean curiosity gap, and REQUESTED BY signals a real community demand."
+    },
+    {
+      "shortCode": "C5VslIUp2KC",
+      "views": 459376,
+      "durationSec": 57.7,
+      "hook_verbatim": "ถ้าให้คนเป็นโรคซื้มเศร้าไปยกเวทจะเกิดอะไรขึ้น? มานี่เลยเดี๋ยวจะเล่าให้ฟัง",
+      "hook_type": "what-happens-if hypothetical question",
+      "beats": [
+        "Opens an experiment-shaped question (what if X group does Y?)",
+        "Signature invite 'มานี่เลยเดี๋ยวจะเล่าให้ฟัง'",
+        "Cites a 2023 RCT, two groups, 8 weeks",
+        "Reports clear result, then poses 'why does it work?' as a second loop",
+        "Gives the hypothesis + a safety caveat",
+        "Share CTA 'ถ้าได้ความรู้ใหม่กดแชร์ด้วยนะครับ'"
+      ],
+      "gems": [
+        "มานี่เลยเดี๋ยวจะเล่าให้ฟัง",
+        "ทำไมมันถึงได้ผลเหรอ?",
+        "ถ้าได้ความรู้ใหม่กดแชร์ด้วยนะครับ"
+      ],
+      "devices": [
+        {"name": "experiment-question open loop", "evidence": "จะเกิดอะไรขึ้น?"},
+        {"name": "nested second loop (why?)", "evidence": "ทำไมมันถึงได้ผลเหรอ?"},
+        {"name": "authority-via-research with citation", "evidence": "ในปี 2023 มีงานวิจัยที่แบ่งคนเป็นสองกลุ่ม"},
+        {"name": "#แก๊งอ่านจบ community tag", "evidence": "ได้ความรู้ใหม่แล้วช่วยกันแชร์ด้วยนะ #แก๊งอ่านจบ"}
+      ],
+      "code_switch": "Thai throughout",
+      "why_worked": "INFERENCE: mental-health crossover topic + research credibility + a double curiosity loop drives the high-intent #แก๊งอ่านจบ crowd to share."
+    },
+    {
+      "shortCode": "DAFrUlnS9K4",
+      "views": 443145,
+      "durationSec": 90,
+      "hook_verbatim": "เอามาไลค์ข้างว่ากินข้าวมื้อเดียว IF เป็นเรื่องดีจริงหรือไม่ครับ คุณพระใส จากใจคนที่ทำ IF มาตั้งแต่ปี 2011 จะบอกว่า IF เนี่ยเป็นแค่เครื่องมือกันตลาด",
+      "hook_type": "contrarian-claim from a 13-year insider (burn-my-own-team)",
+      "beats": [
+        "Positions herself as a long-time IF practitioner (since 2011) = earned right to criticize",
+        "Drops a deliberately provocative claim ('IF is just a marketing tool') and predicts backlash",
+        "Live-quizzes the guest (CK) about their actual eating times to prove they already do IF",
+        "Reframes IF as one tactic, not magic; concedes its real (modest) benefits",
+        "Ethical close: don't push your formula on hungry people"
+      ],
+      "gems": [
+        "จากใจคนที่ทำ IF มาตั้งแต่ปี 2011",
+        "พูดอย่างนี้ปุ๊บต้องมีคนเกียรติผมมากแน่ๆเลย",
+        "ถ้าเขาหิวเข้าเช้าควรปล่อยให้เขากิน"
+      ],
+      "devices": [
+        {"name": "insider-betrayal contrarianism", "evidence": "จากใจคนที่ทำ IF มาตั้งแต่ปี 2011 จะบอกว่า IF เนี่ยเป็นแค่เครื่องมือกันตลาด"},
+        {"name": "predict-your-own-backlash", "evidence": "พูดอย่างนี้ปุ๊บต้องมีคนเกียรติผมมากแน่ๆเลย"},
+        {"name": "live socratic quiz of guest", "evidence": "สมมติ CK นอนกี่โมง? ... กินมื้อสุดท้ายกี่โมง?"}
+      ],
+      "code_switch": "Thai; IF kept in English as the loaded term",
+      "why_worked": "INFERENCE: attacking a fad SHE practices is unexpected, and walking the guest through their own schedule turns abstract debate into a concrete 'oh, I already do this' moment."
+    },
+    {
+      "shortCode": "C66JKrNpZqi",
+      "views": 407419,
+      "durationSec": 58.833,
+      "hook_verbatim": "นึกภาพนะ คุณเป็นคนชอบกินทุเรียน แต่พอจะกินทีไรก็มีเสียงบอกว่ามันอ้วนแคลเยอะ",
+      "hook_type": "second-person scene-set ('imagine you are...')",
+      "beats": [
+        "Puts the viewer inside a guilt scenario they recognize",
+        "Names the antagonist: society that shames you for liking tasty food",
+        "Signature invite 'มันนี่เลยจะเล่าให้ฟัง'",
+        "Concrete calorie comparison (durian vs pad krapao) to dissolve the fear",
+        "Emotional liberation close: 'เราโตกันแล้ว อย่าติดอยู่ในกับจักรของการต้องกลัวและรู้สึกผิด'",
+        "Invite to act together: 'ไปกินทุเรียนกัน'"
+      ],
+      "gems": [
+        "นึกภาพนะ",
+        "มันนี่เลยจะเล่าให้ฟัง",
+        "เราโตกันแล้ว อย่าติดอยู่ในกับจักรของการต้องกลัวและรู้สึกผิดเวลาจะกินของที่ชอบ",
+        "ไปกินทุเรียนกัน"
+      ],
+      "devices": [
+        {"name": "internal-voice externalization", "evidence": "ก็มีเสียงบอกว่ามันอ้วนแคลเยอะ"},
+        {"name": "common-enemy framing (society)", "evidence": "นี่สังคมก็อย่างนี้ ชอบสั่งสอนให้คนกลัวของอร่อย"},
+        {"name": "permission + dignity close", "evidence": "เราโตกันแล้ว"},
+        {"name": "collective call-to-action", "evidence": "ป่ะ ถึงเวลาลดทุเรียนแล้ว ไปกินทุเรียนกัน"}
+      ],
+      "code_switch": "Thai throughout",
+      "why_worked": "INFERENCE: it's emotional permission, not info — she resolves a guilt people carry daily, which feels personally addressed and worth sharing."
+    },
+    {
+      "shortCode": "DANWTCpy6hi",
+      "views": 370397,
+      "durationSec": 55.36,
+      "hook_verbatim": "กินผงโปรตีนเป็นตัวแทนโปรตีนที่มาจากธรรมชาติได้ไหมครับ? ได้",
+      "hook_type": "Q&A cold-open with instant one-word answer ('ได้')",
+      "beats": [
+        "Reads a viewer question then answers in one word immediately (pattern interrupt: no suspense)",
+        "Pre-empts the 'are you selling something' suspicion: 'นี่พูดแบบไม่ได้ขายโปรตีนเลยนะ'",
+        "Lists practical use-cases (elderly, convenience, cost-per-protein vs pad krapao)",
+        "Names the underlying bias being challenged: 'มันขัดกับความคิดคนว่าคนชอบคิดว่ากินอาหารธรรมชาติเท่านั้น'"
+      ],
+      "gems": [
+        "ได้",
+        "นี่พูดแบบไม่ได้ขายโปรตีนเลยนะ",
+        "ซีเคยนึกภาพนะ"
+      ],
+      "devices": [
+        {"name": "instant-answer pattern interrupt", "evidence": "...ได้ไหมครับ? ได้"},
+        {"name": "preempt-the-skeptic", "evidence": "นี่พูดแบบไม่ได้ขายโปรตีนเลยนะ"},
+        {"name": "cost-comparison concretizer", "evidence": "ผัดกะเพรากี่บาท? 60 บาท ... ผงโปรตีนหนึ่งสกูปประมาณ 20 บาท"},
+        {"name": "belief-naming (the real obstacle)", "evidence": "มันขัดกับความคิดคนว่า...กินอาหารธรรมชาติเท่านั้น"}
+      ],
+      "code_switch": "Thai; English caption '@fassai thought on Whey Protein'",
+      "why_worked": "INFERENCE: answering instantly then justifying inverts the usual tease structure, which reads as confident and trustworthy."
+    },
+    {
+      "shortCode": "C7a5c62p_Ct",
+      "views": 363847,
+      "durationSec": 86.6,
+      "hook_verbatim": "CK ในโลกของ content creation เราควรเป็น specialist หรือเราควรเป็น generalist",
+      "hook_type": "guest poses the question to her (peer-to-peer mentor frame)",
+      "beats": [
+        "Conversational two-person setup; the guest asks HER a strategy question",
+        "Answers with a strong stance (specialist first) and her own origin story",
+        "Knife metaphor: sharpen one blade before owning many",
+        "Slapstick interruptions (somtam, getting locked/choked mid-sentence) keep it loose"
+      ],
+      "gems": [
+        "มีดใบแรกต้องคมก่อน",
+        "อ้าวตายแล้ว"
+      ],
+      "devices": [
+        {"name": "metaphor-as-argument (the knife)", "evidence": "ก่อนที่เราจะพยายามทำมีดหลายใบ มีดใบแรกต้องคมก่อน"},
+        {"name": "origin-story authority", "evidence": "ก่อนทำ content ผมก็เริ่มจากที่ผมพูดหน้ากล้อง"},
+        {"name": "comic chaos / blooper texture", "evidence": "กินส้มตำ เอ้ยบวดโดนลัดคอบ้าง ... อ้าวตายแล้ว"}
+      ],
+      "code_switch": "Thai with heavy English content-industry terms (specialist, generalist, content, series)",
+      "why_worked": "INFERENCE: this is a meta/career topic (off her usual fitness lane) delivered as a candid mentor chat — the knife metaphor is screenshot-able wisdom."
+    },
+    {
+      "shortCode": "DBJLn2nMvE0",
+      "views": 290896,
+      "durationSec": 69.066,
+      "hook_verbatim": "ชอบกินแป้งนักใช่ไหม อ้าปากสิครับ",
+      "hook_type": "playful-command / mock-authority prop hook ('open your mouth')",
+      "beats": [
+        "Mock-bossy opener ('open your mouth') with a prop, almost teasing the viewer",
+        "Lists three outdated beliefs the viewer has surely heard",
+        "Declares them obsolete; names the real 99% problem (not knowing WHICH carbs to cut)",
+        "Gives a self-observation method (compare to your own past month)",
+        "Reveals hidden sugars in sauces as the real lever",
+        "Cross-sells own back-catalogue: 'เคยทำคลิปล่าวเรื่องนี้ไปแล้วนะ ย้อนกลับไปดูได้เลย'"
+      ],
+      "gems": [
+        "ชอบกินแป้งนักใช่ไหม อ้าปากสิครับ",
+        "ย้อนกลับไปดูได้เลย"
+      ],
+      "devices": [
+        {"name": "mock-command pattern interrupt", "evidence": "อ้าปากสิครับ"},
+        {"name": "myth-trio teardown", "evidence": "เขาต้องทำกินแป้งจงเย็น ... ต้องตัดแป้ง"},
+        {"name": "self-audit method (not a rule)", "evidence": "การสังเกตตัวเองก่อนว่าในประมาณเดือนที่ผ่านมา...กินเท่าไหร่"},
+        {"name": "back-catalogue cross-link", "evidence": "เคยทำคลิปเรื่องนี้ไปแล้วนะ ย้อนกลับไปดูได้เลย"}
+      ],
+      "code_switch": "Thai; glycemic index spelled out",
+      "why_worked": "INFERENCE: the bossy 'open your mouth' is a physical pattern interrupt that makes you stay, and 'compare to your own past' is rare actionable nuance."
+    },
+    {
+      "shortCode": "C_IauVpp7tB",
+      "views": 278706,
+      "durationSec": 53.466,
+      "hook_verbatim": "ถ้าคุณอยากแรงเยอะแบบได้ผลทันทีนะ ดูคลิปนี้ให้จบนะ มีเทคนิคมาให้ ไม่ได้มาขายอาหารเสริมนะ",
+      "hook_type": "instant-result promise + preempt-the-salesman",
+      "beats": [
+        "Promises an immediate result + 'watch to the end'",
+        "Disarms the 'is this an ad' reflex up front",
+        "Cites a study (social media before lifting reduces strength)",
+        "Three mechanisms (focus, social comparison, cognitive load)",
+        "Self-aware punchline: if you quit social media, who'll watch my videos?"
+      ],
+      "gems": [
+        "ไม่ได้มาขายอาหารเสริมนะ เอาเซอร์สั่นเลยละกัน",
+        "เดี๋ยวนะ ชิบหายละ ถ้าเลิกเล่นโซเชียลนะ แล้วใครจะดูคลิปผมเราสิเนี่ย"
+      ],
+      "devices": [
+        {"name": "preempt-the-salesman", "evidence": "ไม่ได้มาขายอาหารเสริมนะ"},
+        {"name": "watch-to-the-end command", "evidence": "ดูคลิปนี้ให้จบนะ"},
+        {"name": "self-aware fourth-wall punchline", "evidence": "ถ้าเลิกเล่นโซเชียล...แล้วใครจะดูคลิปผมเราสิเนี่ย"}
+      ],
+      "code_switch": "Thai; social media kept English",
+      "why_worked": "INFERENCE: the closing self-roast (my own advice would kill my channel) is a memorable laugh that drives comments."
+    },
+    {
+      "shortCode": "C7-oZS5JpO1",
+      "views": 274838,
+      "durationSec": 59.666,
+      "hook_verbatim": "Nosotros, ¿dónde estamos? ¿Centro World? ¿Español? Es posible.",
+      "hook_type": "foreign-language cold-open (whole reel in broken Spanish, real interaction)",
+      "beats": [
+        "Entire reel is her speaking imperfect Spanish to help two real tourists",
+        "Documentary/vérité texture — actually navigates them to the BTS",
+        "Caption carries the lesson: you don't need perfect language to be useful",
+        "Models courage + 'practice is all around you'"
+      ],
+      "gems": [
+        "งูๆปลาๆ",
+        "Vamos. Amigos en Bangkok."
+      ],
+      "devices": [
+        {"name": "language-as-spectacle (broken on purpose)", "evidence": "ในคลิปคือพูดแบบงูๆปลาๆจริงๆ แต่ก็พานักท่องเที่ยวทั้งคู่ไปขึ้น BTS ได้"},
+        {"name": "be-the-good-host aspirational frame", "evidence": "แค่เราอยากเป็นเจ้าบ้านที่ดี"},
+        {"name": "vulnerability-as-permission", "evidence": "อยากให้ทุกคนเห็น ว่าเราไม่ต้องพูดถูก 100% ก็ได้"}
+      ],
+      "code_switch": "WHOLE-REEL Spanish (transcript is Spanish); Thai only in caption — a deliberate format flip from her norm",
+      "why_worked": "INFERENCE: a whole-reel language stunt is novel for her feed; the imperfect-but-helpful framing is warm and shareable as 'be brave' content."
+    },
+    {
+      "shortCode": "C7QNVhSpy4W",
+      "views": 252867,
+      "durationSec": 58.3,
+      "hook_verbatim": "ถ้าอยากสุขภาพดี คนเลิกกินผลไม้ เพราะผลไม้มีฟลุกโตส แต่บางที่เขาก็บอกผลไม้ดีต่อสุขภาพ สรุปเอายังไงกันแน่",
+      "hook_type": "contradiction-surfacing ('which is it?')",
+      "beats": [
+        "States two contradictory pieces of common advice",
+        "Asks 'so which is true?' → tension",
+        "Signature invite 'มานี่เลยเดี๋ยวเล่าให้ฟัง'",
+        "Explains fructose metabolism, then the stat that fruit-eaters live longer",
+        "Reframes: the problem is total sugar (juice, dried fruit, HFCS, table sugar), not whole fruit",
+        "Blunt slang close: 'เลิกกระแดกกลัวอาหารที่มีอยู่ตามธรรมชาติ'"
+      ],
+      "gems": [
+        "สรุปเอายังไงกันแน่",
+        "มานี่เลยเดี๋ยวเล่าให้ฟัง",
+        "ขอร้องนะครับ เลิกกระแดกกลัวอาหารที่มีอยู่ตามธรรมชาติ"
+      ],
+      "devices": [
+        {"name": "contradiction tension", "evidence": "แต่บางที่เขาก็บอกผลไม้ดีต่อสุขภาพ สรุปเอายังไงกันแน่"},
+        {"name": "reframe the villain (dose, not food)", "evidence": "ปัญหาไม่ได้มาจากการกินผลไม้แต่มาจากการได้รับปริมาณน้ำตาลแต่ละวันมากเกินไป"},
+        {"name": "blunt-slang plea close", "evidence": "เลิกกระแดกกลัวอาหารที่มีอยู่ตามธรรมชาติ"}
+      ],
+      "code_switch": "Thai; fructose/sucrose/HFCS in English",
+      "why_worked": "INFERENCE: resolving a genuine conflicting-advice headache is high-utility, and the salty 'เลิกกระแดก' closer is very her."
+    },
+    {
+      "shortCode": "C_-jqnxMimx",
+      "views": 235856,
+      "durationSec": 52.4,
+      "hook_verbatim": "น้ำตาลเป็นผู้ร้ายของวงการสุขภาพมานานแล้วนะ แต่รู้ป่ะว่ามีอย่างอื่นที่น่ากลัวกว่าน้ำตาล และมันทำมาจากอันนี้",
+      "hook_type": "there's-something-scarier-than-X + prop tease",
+      "beats": [
+        "Dethrones the usual villain (sugar) to crown a scarier one → curiosity",
+        "Prop tease ('made from this') withholds the reveal",
+        "Signature invite 'มันนี่เลย เดี๋ยวเล่าให้ฟัง'",
+        "History + ubiquity of HFCS, hidden in sauces and processed food",
+        "Comic spiral close: if it's made from corn, is corn dangerous too? 'ชิบหายแล้วแดกอะไรไม่ได้ทุกอย่าง'"
+      ],
+      "gems": [
+        "มันนี่เลย เดี๋ยวเล่าให้ฟัง",
+        "ชิบหายแล้วแดกอะไรไม่ได้ทุกอย่าง"
+      ],
+      "devices": [
+        {"name": "villain-upgrade curiosity", "evidence": "มีอย่างอื่นที่น่ากลัวกว่าน้ำตาล"},
+        {"name": "prop withhold", "evidence": "และมันทำมาจากอันนี้"},
+        {"name": "absurd-spiral comic close", "evidence": "ชิบหายแล้วแดกอะไรไม่ได้ทุกอย่าง"}
+      ],
+      "code_switch": "Thai; High Fructose Corn Syrup English",
+      "why_worked": "INFERENCE: 'scarier than sugar' is a strong fear-curiosity hook, defused by a self-deprecating absurd ending that prevents doom-fatigue."
+    },
+    {
+      "shortCode": "C6m8DqhJjuP",
+      "views": 235464,
+      "durationSec": 57.733,
+      "hook_verbatim": "คนรู้ป่ะว่าการท่องจำและอ่านหนังสือสอบคือคำโกหกครั้งใหญ่ของระบบการศึกษา? แล้วเราโดนหลอกกันมาทั้งประเทศ",
+      "hook_type": "big-lie / we've-all-been-deceived conspiracy frame",
+      "beats": [
+        "Frames rote learning as a national-scale deception → us-vs-the-system",
+        "Signature invite 'มันนี่เลยจะเล่าให้ฟัง'",
+        "Relatable scenes (cramming, memorizing a presentation script)",
+        "Explains why schools teach it (easy to deliver, not effective)",
+        "Memory science: recall needs connection, not repetition",
+        "Provocative rhetorical close: why spend years if you forget after the exam?"
+      ],
+      "gems": [
+        "แล้วเราโดนหลอกกันมาทั้งประเทศ",
+        "มันนี่เลยจะเล่าให้ฟัง"
+      ],
+      "devices": [
+        {"name": "national-deception framing", "evidence": "คำโกหกครั้งใหญ่ของระบบการศึกษา ... เราโดนหลอกกันมาทั้งประเทศ"},
+        {"name": "institution-as-antagonist", "evidence": "มันง่ายในการป้อนความรู้ให้เด็ก"},
+        {"name": "provocative reductio close", "evidence": "ทำไมไม่รวบรัสแล้วก็มีวิชาท่องก่อนสอบไปซะเลย"}
+      ],
+      "code_switch": "Thai throughout",
+      "why_worked": "INFERENCE: a learning/education topic with a 'we were all lied to' frame taps a near-universal grievance — high relatability outside fitness."
+    },
+    {
+      "shortCode": "C5QkCFYJp-I",
+      "views": 226025,
+      "durationSec": 55.066,
+      "hook_verbatim": "กินดึกสมผลต่อความอ้วนไหม มานี่เลย เดี๋ยวจะเล่าให้ฟัง",
+      "hook_type": "common-question + immediate signature invite",
+      "beats": [
+        "Poses a FAQ directly, invites with 'มานี่เลย เดี๋ยวจะเล่าให้ฟัง'",
+        "Distinguishes 'late' from 'right before bed' (the real issue)",
+        "Mechanism: digestion disrupts sleep → stress → snack cycle",
+        "Practical rule (no food 3h before sleep) + protein-veg-fat tip",
+        "Open invitation to comment questions"
+      ],
+      "gems": [
+        "มานี่เลย เดี๋ยวจะเล่าให้ฟัง",
+        "มีคำถามอะไรก็เจอกันในคอมเบ้นต์นะครับ"
+      ],
+      "devices": [
+        {"name": "distinction-drawing reframe", "evidence": "การกินดึกอาจจะไม่ได้แย่ แต่การกินก่อนนอนอันนี้ไม่แนะนำ"},
+        {"name": "vicious-cycle explainer", "evidence": "ก็กลายเป็นวงจรอุบาททำให้เราอ้วน"},
+        {"name": "comment-invitation close", "evidence": "มีคำถามอะไรก็เจอกันในคอมเบ้นต์นะครับ"}
+      ],
+      "code_switch": "Thai throughout",
+      "why_worked": "INFERENCE: answers a guilt-laden everyday question with a clean rule of thumb; REQUESTED BY in caption adds demand signal."
+    },
+    {
+      "shortCode": "DAmx5uiy1rm",
+      "views": 213471,
+      "durationSec": 75.72,
+      "hook_verbatim": "ข้าวขาวคือเป็นผู้ร้ายใช่ไหม? คือประเด็นเรื่องข้าวขาวดีเบจกันมาแบบ 20-30 ปีแล้ว",
+      "hook_type": "is-X-really-the-villain + decades-of-debate framing",
+      "beats": [
+        "Casual two-person chat; opens questioning the 'white rice is bad' dogma",
+        "Drops insider credential (used to run a food business → knows wholewheat bread is just white bread upsold)",
+        "Argues the difference is overstated; what matters is total context",
+        "Vivid relatable example: brown rice is hard, so you add fat to make it tasty → defeats the point"
+      ],
+      "gems": [
+        "ไม่แมทเทอร์นะ",
+        "ขนมปังโควิดมันก็คือขนมปังขาวที่สายเกรด"
+      ],
+      "devices": [
+        {"name": "insider-debunk via past business", "evidence": "เคยทำธุรกิจเกี่ยวกับอาหารมาก่อนเราจะรู้ว่าขนมปังโฮลวีต...ก็คือขนมปังขาว"},
+        {"name": "reductio of the 'healthy' habit", "evidence": "CK ต้องไปเติมไข่มัน...ไอ้ตรงนั้นก็ทำให้อ้วน"},
+        {"name": "code-switch emphasis word", "evidence": "ไม่แมทเทอร์นะ"}
+      ],
+      "code_switch": "Thai with English caption; matter used as a Thai verb ('ไม่แมทเทอร์')",
+      "why_worked": "INFERENCE: insider 'I ran a food company, here's the trick' credibility cuts through a tired debate; conversational format feels honest."
+    },
+    {
+      "shortCode": "DATGEiayqNk",
+      "views": 208951,
+      "durationSec": 90,
+      "hook_verbatim": "ขอแขกรับเชิญของ Ice Star มันนี่คือไม่ธรรมดานะครับ ต้องบอกคุณฟ้าสักอย่างนี้นะ",
+      "hook_type": "challenge-spectacle / endurance stunt (30-min ice bath)",
+      "beats": [
+        "Game-show framing ('Ice Star') with a host hyping the guest",
+        "Pure physical ordeal as content — shivering, pain, real-time reactions",
+        "Self-aware caption disclaimer: 'we did it for content, not health benefits haha'",
+        "Camaraderie + suffering bonding"
+      ],
+      "gems": [
+        "ทำไมวะมือเดียวด้วย",
+        "ประสบการณ์ใหม่"
+      ],
+      "devices": [
+        {"name": "endurance-stunt spectacle", "evidence": "เราทำ Ice Star เขายืดเหมือนแบบ MMA ไฟต์"},
+        {"name": "honest disclaimer (it's for content)", "evidence": "we did it for content, not health benefits haha"},
+        {"name": "real-time suffering reactions", "evidence": "สั่นแล้วมันเจ็บมากเลยนะ"}
+      ],
+      "code_switch": "Thai; English caption with the honesty note",
+      "why_worked": "INFERENCE: watchable physical stakes + transparent 'this is just for content' honesty keeps it entertaining rather than fake-guru."
+    },
+    {
+      "shortCode": "C9M3FMhPeLk",
+      "views": 195302,
+      "durationSec": 58.633,
+      "hook_verbatim": "เคยได้ยินมา ที่เขาบอกว่ากินโปรตีนเยอะๆแล้วร่างกายจะดูดซึมได้หมด มันมาจากงานวิจัยที่เก่ามากๆ",
+      "hook_type": "you've-heard-X-but-it's-outdated debunk",
+      "beats": [
+        "Names an old belief and immediately flags it as outdated/weak science",
+        "Explains why the old studies were flawed (short, few people, whey)",
+        "New study: 3 groups (0g, 25g, 100g protein) → 100g builds more",
+        "Caveat: total daily protein matters more than per-meal",
+        "Cliffhanger to a sequel: 'มันเคยได้ยินว่ากินโปรตีนเยอะๆแล้วเป็นโลกไต ชิบหายแล้วต้องมีตอนต่อป่ะ'"
+      ],
+      "gems": [
+        "ชิบหายแล้วต้องมีตอนต่อป่ะ",
+        "เม้นมาว่า 'ตห'"
+      ],
+      "devices": [
+        {"name": "outdated-science debunk", "evidence": "มันมาจากงานวิจัยที่เก่ามากๆและทำในคนแค่ไม่กี่คน"},
+        {"name": "cliffhanger to sequel", "evidence": "เป็นโลกไต ชิบหายแล้วต้องมีตอนต่อป่ะ"},
+        {"name": "comment-keyword bait ('ตห')", "evidence": "ดูจบแล้ว เม้นมาเยอะๆ ว่า 'ตห'"}
+      ],
+      "code_switch": "Thai; anabolic English",
+      "why_worked": "INFERENCE: the 'ตห' keyword bait + an explicit cliffhanger to a kidney-disease sequel manufactures both comments and return-viewing."
+    },
+    {
+      "shortCode": "C6cyJkKpHhF",
+      "views": 193264,
+      "durationSec": 59.833,
+      "hook_verbatim": "คนเคยเป็นป่ะ สนใจหลายอย่างแต่ไม่เก่งสักอย่าง ตอนเด็กๆผมเคยโดนอาม่าและยัดยาด่าว่าเป็นเป็ด",
+      "hook_type": "shared-wound + dialect family-shaming anecdote",
+      "beats": [
+        "Names a common insecurity (jack of all trades) then personalizes it",
+        "Dialect-laced family memory: grandma (อาม่า) called him a 'duck'",
+        "Poses the specialist-vs-generalist dilemma",
+        "Lays out pros/cons of each, balanced",
+        "Resolution: a new third category, 'Multi-Skill Specialist'",
+        "EP1/2 series framing + comment 'เป็ด' bait"
+      ],
+      "gems": [
+        "ลื้อจะเอาลีอาราย เอาสักอย่าง",
+        "ผมเคยโดนอาม่า อาอี๊ ด่าว่าเป็นเป็ด!",
+        "หมดยุคที่เราต้องเลือกทางใดทางหนึ่งแล้ว"
+      ],
+      "devices": [
+        {"name": "dialect family-shaming relatability (อาม่า, ลื้อ)", "evidence": "ผมเคยโดนอาม่า อาอี๊ ด่าว่าเป็นเป็ด"},
+        {"name": "false-binary teardown", "evidence": "ผมว่ามันหมดยุคที่เราต้องเลือกทางใดทางหนึ่งแล้ว"},
+        {"name": "coined-term payoff (Multi-Skill Specialist)", "evidence": "ปัจจุบันมีสิ่งที่เรียกว่า Multi-Skill Specialist"},
+        {"name": "comment-keyword 'เป็ด' + EP series", "evidence": "เม้นมาว่า 'เป็ด' เดี๋ยวมีตอนต่อนะ"}
+      ],
+      "code_switch": "Thai with Teochew dialect (ลื้อ, อาม่า, อาอี๊); specialist/generalist English",
+      "why_worked": "INFERENCE: the อาม่า 'duck' shaming is a hyper-Thai relatable wound; resolving a binary into a flattering new label gives viewers an identity to claim."
+    },
+    {
+      "shortCode": "C-C6_GVPdPk",
+      "views": 191893,
+      "durationSec": 58.833,
+      "hook_verbatim": "Water fasting is actually ดีต่อสุขภาพ? มานี่เลย เดี๋ยวจะเล่าให้ฟัง",
+      "hook_type": "English-fragment cold-open → Thai flip (bilingual hook)",
+      "beats": [
+        "Half-English half-Thai hook sentence (code-switch as the hook itself)",
+        "Signature invite",
+        "How-to structure (3 phases of water fasting) — looks like a sincere guide",
+        "Then the rug-pull: studies were done on mice + Refeeding Syndrome can kill",
+        "Cliffhanger gotcha close: 'อย่าไปบอกใครนะว่างานวิจัยทำในหนู ชิบหายละ ต้องมีตอนต่อ'"
+      ],
+      "gems": [
+        "มานี่เลย เดี๋ยวจะเล่าให้ฟัง",
+        "อย่าไปบอกใครนะว่างานวิจัยทำในหนู ชิบหายละ ต้องมีตอนต่อแล้วละ",
+        "เม้นมาว่า 'ชห'"
+      ],
+      "devices": [
+        {"name": "bilingual hook code-switch", "evidence": "Water fasting is actually ดีต่อสุขภาพ?"},
+        {"name": "fake-guide → rug-pull", "evidence": "มีหลายงานวิจัยนะที่...ลดความเสี่ยงมาเร็ง...อย่าไปบอกใครนะว่างานวิจัยทำในหนู"},
+        {"name": "secret-confidant tone ('don't tell anyone')", "evidence": "อย่าไปบอกใครนะว่า..."},
+        {"name": "comment-keyword 'ชห' + sequel", "evidence": "ดูให้จบ แล้วเม้นมาว่า 'ชห'"}
+      ],
+      "code_switch": "Hook is English→Thai mid-sentence; body Thai with fasting terms English",
+      "why_worked": "INFERENCE: the 'whisper a secret' device ('don't tell anyone the study was on mice') plus a keyword cliffhanger is a comment-and-return engine."
+    },
+    {
+      "shortCode": "C7K_sFkhm2h",
+      "views": 190161,
+      "durationSec": 59.933,
+      "hook_verbatim": "คนเคยตักน้ำตาลลดน้ำหวานแล้วหุดหงิดง่ายระหว่างวันมา มานี่เลยเดี๋ยวเล่าให้ฟัง",
+      "hook_type": "did-you-ever-feel-X relatable-symptom hook",
+      "beats": [
+        "Names a felt symptom (irritable when cutting sugar)",
+        "Signature invite",
+        "Explains the brain chemistry (endorphin/serotonin/dopamine) of sugar comfort",
+        "Diagnoses the trap (cutting sweets removes the comfort)",
+        "Three fixes (cut hidden savory sugars first, taper, swap sweeteners)",
+        "Honest caveat: if you keep binging, you may just be torturing yourself"
+      ],
+      "gems": [
+        "มานี่เลยเดี๋ยวเล่าให้ฟัง",
+        "บางทีเราจะทรมานตัวเองฟรีก็ได้"
+      ],
+      "devices": [
+        {"name": "name-the-symptom relatability", "evidence": "ตักน้ำตาลลดน้ำหวานแล้วหุดหงิดง่ายระหว่างวัน"},
+        {"name": "brain-chemistry authority", "evidence": "สมองคนเรามันหลังคอร์โมน...เอนโดฟิน ซอลโทนิน...โดปัน"},
+        {"name": "blunt honesty caveat", "evidence": "บางทีเราจะทรมานตัวเองฟรีก็ได้"}
+      ],
+      "code_switch": "Thai; neurotransmitter names transliterated",
+      "why_worked": "INFERENCE: naming a precise felt symptom (irritability) makes viewers feel seen, and the 'don't torture yourself for free' honesty builds trust."
+    },
+    {
+      "shortCode": "C4vPrEnJATB",
+      "views": 189627,
+      "durationSec": 59.433,
+      "hook_verbatim": "งานวิจัยใหม่พบว่าคนที่ทำ IF มีโอกาสตายจากโรคหัวใจ สรุปการทำ IF มันอันตรายจริงไหม? คำตอบไม่ใช่อย่างที่คุณคิด",
+      "hook_type": "scare-headline + 'the answer isn't what you think'",
+      "beats": [
+        "Leads with the alarming viral headline (IF → heart death)",
+        "Immediately signals a twist ('not what you think')",
+        "Systematically lists 5 flaws of the study (survey bias, no diet control, correlation not causation, didn't even use 'IF', full paper unreleased)",
+        "Meta-lesson: see both sides, don't over-hype OR over-fear",
+        "Direct follow CTA"
+      ],
+      "gems": [
+        "คำตอบไม่ใช่อย่างที่คุณคิด",
+        "อย่าอวย IF จดเกินความเป็นจริงและก็อย่ากลัวอะไรง่ายๆ",
+        "ถ้าชอบคอนเทนต์ที่คิดวิคร้อด้วยตักกะกะแบบนี้ กดติดตามกันไว้"
+      ],
+      "devices": [
+        {"name": "ride-the-viral-fear then debunk", "evidence": "งานวิจัยใหม่พบว่าคนที่ทำ IF มีโอกาสตายจากโรคหัวใจ"},
+        {"name": "numbered-flaws teardown (media literacy)", "evidence": "ปัญหาแรก...ปัญหาที่สอง...ปัญหาที่สาม..."},
+        {"name": "balanced-thinker positioning", "evidence": "มองทุกอย่างให้เห็นทั้งข้อดีและข้อเสีย"}
+      ],
+      "code_switch": "Thai; IF / Correlation English",
+      "why_worked": "INFERENCE: catching a scary headline at peak virality then dismantling it positions her as the calm expert — high follow-conversion."
+    },
+    {
+      "shortCode": "C7jS2cZprfX",
+      "views": 179833,
+      "durationSec": 59.966,
+      "hook_verbatim": "90% ของคนชอบออกกำลังกาย มักจะมองข้างความเข้มข้น บางคนเทรนเบาเกินไปหรือไม่ก็หนักเกินไป",
+      "hook_type": "stat-shock '90% of people' authority-stat hook",
+      "beats": [
+        "Opens with a '90% get this wrong' stat → in-group/out-group",
+        "'The fix isn't what you think' twist",
+        "Breaks 'hard vs easy' into 4 dimensions (perceived exertion, time/stress, exercise type, body part)",
+        "Shows how the framework lets you adapt programming"
+      ],
+      "gems": [
+        "วิธีแก้ไม่ใช่อย่างที่คุณคิด",
+        "สิ่งที่ 90% ของคนไม่รู้"
+      ],
+      "devices": [
+        {"name": "stat-shock in-group framing", "evidence": "90% ของคนชอบออกกำลังกาย มักจะมองข้างความเข้มข้น"},
+        {"name": "not-what-you-think twist", "evidence": "วิธีแก้ไม่ใช่อย่างที่คุณคิด"},
+        {"name": "decompose-into-N-dimensions teaching frame", "evidence": "การแตกย้อยคำว่าหนักเบาออกมาเป็น 4 มิติ"}
+      ],
+      "code_switch": "Thai; cardio English",
+      "why_worked": "INFERENCE: a round '90%' stat creates instant curiosity about which side you're on; the 4-dimension breakdown feels like premium insight."
+    },
+    {
+      "shortCode": "C7eLAGYvI1W",
+      "views": 175139,
+      "durationSec": 58.266,
+      "hook_verbatim": "เคยสงสัยไหมว่าถ้าเราออกกำลังกายเสร็จดึกๆแล้วไม่กินอะไรเลย มันจะทำให้ย่ำอยู่กับที่หรือเปล่า",
+      "hook_type": "ever-wondered worry-question hook",
+      "beats": [
+        "Voices a specific worry (training late, not eating, wasted gains)",
+        "Signature invite",
+        "Reassures: total daily nutrition > single post-workout meal",
+        "Explains anabolic window is actually 4-6h",
+        "Practical options (protein before, shake during, small carb+protein meal after)",
+        "Share CTA"
+      ],
+      "gems": [
+        "มานี่เลยเดี๋ยวเล่าให้ฟัง",
+        "ถ้าคลิปนี้เป็นประโยชน์ช่วยกดแชร์ด้วยนะ"
+      ],
+      "devices": [
+        {"name": "validate-then-relieve worry", "evidence": "มันก็ไม่เป็นไร"},
+        {"name": "myth-correction (anabolic window)", "evidence": "anabolic effect ซึ่งมันสามารถอยู่ได้นานถึง 4-6 ชั่วโมง"},
+        {"name": "share CTA", "evidence": "ถ้าคลิปนี้เป็นประโยชน์ช่วยกดแชร์ด้วยนะ"}
+      ],
+      "code_switch": "Thai; anabolic English",
+      "why_worked": "INFERENCE: relieves a guilt/anxiety many gym-goers feel; reassurance content is highly saveable."
+    },
+    {
+      "shortCode": "C-m8-IvK8JC",
+      "views": 168122,
+      "durationSec": 56.433,
+      "hook_verbatim": "ถ้าบอกว่ากินโปรตีนเยอะๆแล้วอายุยืนกว่า คนที่แอนตี้โปรตีนต้องเกลียดคลิปนี้แน่เลย",
+      "hook_type": "call-out-the-hater + counterclaim",
+      "beats": [
+        "Predicts the anti-protein group will hate it; lists their three beliefs",
+        "Cites a 32-year, 50k-person study favoring protein",
+        "BUT the honest caveats: plant protein + low sugar drove it; survey-based; uncontrolled",
+        "Fair conclusion: can't prove protein extends life, but it doesn't shorten it"
+      ],
+      "gems": [
+        "คนที่แอนตี้โปรตีนต้องเกลียดคลิปนี้แน่เลย",
+        "สายกินเนื้ออย่าเพิ่งหลงดีใจนะ"
+      ],
+      "devices": [
+        {"name": "calling-out-a-target-group", "evidence": "คนที่แอนตี้โปรตีนต้องเกลียดคลิปนี้"},
+        {"name": "deflate-your-own-side (anti-confirmation bias)", "evidence": "สายกินเนื้ออย่าเพิ่งหลงดีใจนะ"},
+        {"name": "honest caveat stacking", "evidence": "เขากินโปรตีนจากพืชและเขาลดน้ำตาลด้วย"}
+      ],
+      "code_switch": "Thai; anti / confirm English",
+      "why_worked": "INFERENCE: she antagonizes one tribe in the hook then refuses to flatter the other tribe — the even-handedness reads as rare and trustworthy."
+    },
+    {
+      "shortCode": "C8maV9RS7t8",
+      "views": 163695,
+      "durationSec": 55.933,
+      "hook_verbatim": "การเป็นคนขี้เกรงใจและปฏิเสธคนไม่เป็นโคตรอันตรายเลยนะ ทำแบบทดสอบกันดูว่าคุณเป็น People Pleaser หรือเปล่า",
+      "hook_type": "self-diagnostic quiz hook ('how many do you tick?')",
+      "beats": [
+        "Frames a trait as dangerous, then turns the reel into a checklist test",
+        "Counts off 8 numbered signs of a people-pleaser",
+        "Each item is a precise, recognizable behavior",
+        "Scoring rule at the end ('more than 4 = you are one')",
+        "Caption asks 'เป็นกันกี่ข้อ?' to drive comments"
+      ],
+      "gems": [
+        "ทำแบบทดสอบกันดูว่าคุณเป็น People Pleaser หรือเปล่า",
+        "เอาไว้ถ้าเกิดมันตรงเกินสี่ข้อนี้นะ คุณเป็น People Pleaser"
+      ],
+      "devices": [
+        {"name": "self-diagnostic checklist format", "evidence": "ทำแบบทดสอบกันดูว่าคุณเป็น People Pleaser"},
+        {"name": "numbered-symptom escalation", "evidence": "เพราะที่นึงคือ...เพราะที่สองคือ...ข้อที่เจ็ด...ข้อแปด"},
+        {"name": "tally-and-judge close (comment driver)", "evidence": "ตรงเกินสี่ข้อนี้นะ คุณเป็น People Pleaser"}
+      ],
+      "code_switch": "Thai; People Pleaser / Yes English",
+      "why_worked": "INFERENCE: checklist quizzes are self-referential and tag-able ('this is so you') — pure save+share+comment fuel, no fitness needed."
+    },
+    {
+      "shortCode": "DCOoOeJim65",
+      "views": 161063,
+      "durationSec": 74.5,
+      "hook_verbatim": "เด็กสมัยนี้ดูแบบ sensitive เนอะ แค่ทำงานหนักนิดหน่อย ชีวิตลำบากก็เป็นโลกสุมเศร้าแล้ว",
+      "hook_type": "bait-the-boomer-take then subvert it (ventriloquized opinion)",
+      "beats": [
+        "Opens voicing a dismissive 'kids these days are soft' take",
+        "Reveals it's overheard adults talking, not her view",
+        "Subverts it: depression existed before we had the word (cancer analogy)",
+        "Reframes the elder's role toward compassion",
+        "Caption invites debate: 'ถ้าคุณเจอแบบนี้ คุณจะคิดยังไง เม้นมา'"
+      ],
+      "gems": [
+        "เด็กสมัยนี้ดูแบบ sensitive เนอะ",
+        "เมื่อก่อนมนุษย์อาจจะไม่รู้จักมะเร็งด้วยซ้ำ แต่มันไม่ได้แปลว่ามะเร็งนี่ มันเพิ่งจะมามีในทุกวันนี้"
+      ],
+      "devices": [
+        {"name": "ventriloquized-bait opinion", "evidence": "เด็กสมัยนี้ดูแบบ sensitive เนอะ"},
+        {"name": "analogy-as-rebuttal (cancer)", "evidence": "เมื่อก่อนมนุษย์อาจจะไม่รู้จักมะเร็งด้วยซ้ำ"},
+        {"name": "generational-debate comment bait", "evidence": "ถ้าคุณเจอแบบนี้ คุณจะคิดยังไง เม้นมา"}
+      ],
+      "code_switch": "Thai; sensitive / work-life balance English",
+      "why_worked": "INFERENCE: opening with a divisive take you might agree OR disagree with maximizes comment friction, then she earns goodwill by landing on empathy."
+    },
+    {
+      "shortCode": "C9xAX9QvYep",
+      "views": 153962,
+      "durationSec": 56.9,
+      "hook_verbatim": "โปรตีนจากพื้นหรือโปรตีนจากสัตว์ อันไหนสร้างกล้ามดีกว่ากัน? ถ้าเราไปถามคนที่ขายโปรตีนจากพื้น เขาก็จะตอบว่าพื้น",
+      "hook_type": "versus-question + expose-everyone's-bias",
+      "beats": [
+        "Poses an A-vs-B question",
+        "Points out each camp answers from self-interest (the bias frame)",
+        "Promises to use evidence not opinion (3,000 studies → 18)",
+        "Result: both build muscle; meat marginally more (0.5%)",
+        "Slang punch: 'อย่าเห่อหมอย' — don't over-fuss over 0.5%"
+      ],
+      "gems": [
+        "มานี่เลยเดี๋ยวเล่าให้ฟัง",
+        "อย่าเห่อหมอย",
+        "มันต่างแค่ 0.5% เอาวันลาไปใส่ใจเรื่องอื่นดีกว่า"
+      ],
+      "devices": [
+        {"name": "expose-the-bias of both sides", "evidence": "ถ้าไปถามคนที่ขายโปรตีนจากพืช = พืชสิ"},
+        {"name": "evidence-volume authority (3000→18)", "evidence": "การกลั่นข้อมูลจาก 3,000 งานวิจัยจนเหลือแค่ 18 ชิ้น"},
+        {"name": "deflationary slang close ('อย่าเห่อหมอย')", "evidence": "ขอร้องเถอะครับ มันต่างแค่ 0.5%"}
+      ],
+      "code_switch": "Thai; plant-based English",
+      "why_worked": "INFERENCE: exposing both sides' financial bias is disarming, and the rude-funny 'อย่าเห่อหมอย' deflation is quotable and shareable."
+    },
+    {
+      "shortCode": "DCyvMboS3Eg",
+      "views": 137515,
+      "durationSec": 65.966,
+      "hook_verbatim": "ถ้าพูดตรง ๆ ผมไม่คิดว่าการเรียนมหาลัยสำคัญขนาดนั้นนะ อย่างผมเองตอนอายุ 19 ทำงานบนเรือสำราญ",
+      "hook_type": "frank-confession contrarian + biographical proof",
+      "beats": [
+        "Frank 'I'll be honest' contrarian opinion about university",
+        "Backs it with a vivid personal story (age 19, cruise ship, crossing the equator, seasickness, certificate)",
+        "Argues Thai society over-values the degree/face over real skills",
+        "Hedges respectfully (learning matters, context matters)",
+        "Teases a future story: 'เอาไว้วันหลังเดี๋ยวมาเล่าให้ฟัง'"
+      ],
+      "gems": [
+        "ถ้าพูดตรง ๆ",
+        "ปริญญา is overrated",
+        "เอาไว้วันหลังเดี๋ยวมาเล่าให้ฟัง"
+      ],
+      "devices": [
+        {"name": "frank-confession opener", "evidence": "ถ้าพูดตรง ๆ ผมไม่คิดว่าการเรียนมหาลัยสำคัญขนาดนั้นนะ"},
+        {"name": "biographical proof-by-story", "evidence": "ตอนอายุ 19 ทำงานบนเรือสำราญ...ล่องเรือข้ามเส้นสูงสุดจากบราซิลไปอัฟฟริกา"},
+        {"name": "open-loop teaser for next reel", "evidence": "เอาไว้วันหลังเดี๋ยวมาเล่าให้ฟัง"}
+      ],
+      "code_switch": "Thai; caption hybrid 'ปริญญา is overrated'",
+      "why_worked": "INFERENCE: a spicy social-norm opinion + a genuinely interesting life story (not fitness) is broadly relatable and debate-inducing."
+    },
+    {
+      "shortCode": "C9e4Ot3Jp_T",
+      "views": 134789,
+      "durationSec": 51.666,
+      "hook_verbatim": "ถ้าผมบอกว่าคนที่กินโปรตีนเยอะๆเนี่ย สุขภาพไตดีกว่า ต้องทริกเกอร์คนหลายคนแน่นอนเลย เอ้าๆ ก็งานวิจัยมันออกมาอย่างนี้",
+      "hook_type": "I'll-trigger-you counterclaim + shrug ('ก็งานวิจัยออกมาแบบนี้')",
+      "beats": [
+        "Provocative reversal (high protein → healthier kidneys) + predicts triggering people",
+        "Mock-innocent shrug: 'I don't make the rules, the study does'",
+        "Signature invite",
+        "Cites 500k-person 4-year study, gives the relative risks",
+        "Strong caveat (observational, healthy subjects) — won't overclaim",
+        "Plea: stop scapegoating protein"
+      ],
+      "gems": [
+        "ต้องทริกเกอร์คนหลายคนแน่นอนเลย",
+        "เอ้าๆ ก็งานวิจัยมันออกมาอย่างนี้",
+        "เลิกชิ้นิ้วแล้วก็โทษโปรตีนไปผู้ร้ายแล้วล่ะ"
+      ],
+      "devices": [
+        {"name": "predict-the-trigger", "evidence": "ต้องทริกเกอร์คนหลายคนแน่นอนเลย"},
+        {"name": "innocent-messenger shrug", "evidence": "เอ้าๆ ก็งานวิจัยมันออกมาอย่างนี้"},
+        {"name": "refuse-to-overclaim caveat", "evidence": "อย่าเพิ่งด่วนสรุปว่า...โปรตีนเนี่ย แก้โรคไตได้นะ"},
+        {"name": "comment-keyword 'ตห'", "evidence": "เม้นมานะว่า ตห!"}
+      ],
+      "code_switch": "Thai; trigger / observational study / confirm English",
+      "why_worked": "INFERENCE: 'I'll trigger you but it's the study's fault' lets her be provocative AND credible at once — the shrug is the charm."
+    },
+    {
+      "shortCode": "C4raN9GJafM",
+      "views": 118524,
+      "durationSec": 59.966,
+      "hook_verbatim": "คุณเคยรู้สึกสงสัยในตัวเองไหม สงสัยในคุณค่าของตัวเอง หรือสงสัยในความสามารถ",
+      "hook_type": "anaphora / rhythmic self-doubt litany",
+      "beats": [
+        "Repetitive 'do you ever doubt your... your... your...' rhythm draws you in",
+        "Reveals SHE asks these daily — confesses fear of posting her own content",
+        "Names the concept (Self-Doubt) and reframes it as necessary for growth",
+        "Coping methods (presence, journaling)",
+        "Meta-reveal: this very reel came from her own diary"
+      ],
+      "gems": [
+        "คำถามต่าง ๆ เหล่านี้ผมก็ถามตัวเองทุกวัน",
+        "อย่างคลิปนี้ก็เป็นหนึ่งหน้าที่มาจากแดรีของผมเอง"
+      ],
+      "devices": [
+        {"name": "anaphora rhythm hook", "evidence": "สงสัยในคุณค่าของตัวเอง หรือสงสัยในความสามารถ สงสัยในทางเลือก..."},
+        {"name": "creator-vulnerability confession", "evidence": "ผมเขียนสคริปต์ถ่ายทำและตัดต่อไว้หลายคลิป แต่ไม่กล้าลง"},
+        {"name": "meta self-reference (diary → this reel)", "evidence": "อย่างคลิปนี้ก็เป็นหนึ่งหน้าที่มาจากแดรีของผมเอง"}
+      ],
+      "code_switch": "Thai; Self-Doubt English",
+      "why_worked": "INFERENCE: rhythmic listing of universal doubts + a creator confessing his own fear of posting is deeply relatable and parasocial-bonding."
+    },
+    {
+      "shortCode": "C8b7JPBSDpC",
+      "views": 112851,
+      "durationSec": 53.733,
+      "hook_verbatim": "เคยได้ยินมา ที่เขาบอกว่าแป้งแล้วก็น้ำตาลทำให้อินซูลินหลัง ถ้าอินซูลินหลังเยอะ ๆ มันจะทำให้เราอ้วน",
+      "hook_type": "you've-heard-X global-fear debunk",
+      "beats": [
+        "Names a worldwide fear (insulin = fat) — frames it as a global panic",
+        "Explains insulin's real job calmly",
+        "Distinguishes healthy vs diabetic/insulin-resistant context",
+        "Reframes insulin as a friend not foe",
+        "Plea to stop fear-mongering the field"
+      ],
+      "gems": [
+        "กลัวกันจนสติแตกทั่วโลก",
+        "อินซูลินเป็นเหมือนเพื่อนมากกว่าสตรู",
+        "ขอร้องเถอะครับ อย่าทำให้วงการ...น่ากลัวไปเลย"
+      ],
+      "devices": [
+        {"name": "global-panic framing", "evidence": "เป็นกันทั่วโลกเลย"},
+        {"name": "reframe villain as friend", "evidence": "อินซูลินเป็นเหมือนเพื่อนมากกว่าสตรู"},
+        {"name": "anti-fearmongering plea ('ขอร้องเถอะครับ')", "evidence": "อย่าทำให้วงการ...การนั้นน่ากลัวไปเลย"}
+      ],
+      "code_switch": "Thai; insulin / glucose English",
+      "why_worked": "INFERENCE: she reframes a demonized concept as a 'friend' — a calming counter-narrative against panic content that builds her trusted-adult brand."
+    },
+    {
+      "shortCode": "DAqUQmaPugC",
+      "views": 104181,
+      "durationSec": 54.2,
+      "hook_verbatim": "ถ้าอยากกินเจให้ผอม ดูคลิปนี้ให้จบนะ อันนี้เลย เดี๋ยวเล่าให้ฟัง",
+      "hook_type": "conditional-promise + prop-demo (sugar cubes)",
+      "beats": [
+        "If-you-want-X watch-to-end conditional hook",
+        "Signature invite",
+        "Physical prop demo: dipping sauce = 160g sugar = 47 visible cubes",
+        "Fair concession (the cup isn't literally 160g) but the visual lands",
+        "Oil + starch tally → exceeds daily needs, low protein",
+        "Balanced close: not saying เจ is bad, just see it clearly"
+      ],
+      "gems": [
+        "อันนี้เลย เดี๋ยวเล่าให้ฟัง",
+        "เนี่ยมันคือน้ำเชื้อมชัดๆ",
+        "ถ้ารู้แล้วจะร้อง!"
+      ],
+      "devices": [
+        {"name": "shock-visual prop (47 sugar cubes)", "evidence": "น้ำตาลทั้งหมดคือน้ำตาล 47 ก้อน"},
+        {"name": "pre-empt-the-fairness-objection", "evidence": "ถ้าพูดแบบแฟร์ๆ ในถ้วยนั้นมันก็ไม่ถึง 160 กรัมหรอก"},
+        {"name": "send-this-to-someone caption trigger", "evidence": "ส่งคลิปนี้ให้คนที่เชื่อว่ากินเจแล้วจะผอมดู"}
+      ],
+      "code_switch": "Thai throughout",
+      "why_worked": "INFERENCE: a tangible 47-cubes visual makes an abstract number impossible to unsee; 'send this to someone who believes X' is a built-in share trigger."
+    },
+    {
+      "shortCode": "C8KD7UlBIOR",
+      "views": 100156,
+      "durationSec": 58.133,
+      "hook_verbatim": "ถ้าเรากินแป้งและน้ำตาลตอนกลางคืนจะเกิดอะไรขึ้น? มานี่แหละเดี๋ยวเล่าให้ฟัง",
+      "hook_type": "what-happens-if + secret-formula-exists tease",
+      "beats": [
+        "Poses the night-carbs question, signature invite",
+        "Voices the obvious assumption (night carbs = fat) then teases that a formula exists to eat carbs at night and stay lean",
+        "Personal story: found 'Carbs Backloading' 15 yrs ago, rushed to try it",
+        "Explains the method (cut carbs all day, lift at night, then carb up)",
+        "Honest verdict: worked at first but all-day carb-cutting causes binges; not sustainable",
+        "Cliffhanger to insulin sequel + share CTA"
+      ],
+      "gems": [
+        "มานี่แหละเดี๋ยวเล่าให้ฟัง",
+        "ผมรีบซื้อมาลองทำ",
+        "ถ้าอยากฟังต่อกดแชร์ด้วยนะ อร่อย"
+      ],
+      "devices": [
+        {"name": "secret-formula-exists curiosity", "evidence": "ในโลกนี้มีสูตรว่าความอ้วนให้คุณกินแป้งและน้ำตาลตอนกลางคืนได้"},
+        {"name": "I-tried-it-myself credibility", "evidence": "ผมเจอทั้งสื่อเรียมนึง ชื่อว่า Carbs Black Loading ... ผมรีบซื้อมาลองทำ"},
+        {"name": "honest-it-didn't-last verdict", "evidence": "การอดแป้งทั้งวันมันทำให้ช่วงเย็นมันก็ต้องบากแตกง่าย"},
+        {"name": "cliffhanger to sequel + share CTA", "evidence": "ถ้าอยากฟังต่อกดแชร์ด้วยนะ"}
+      ],
+      "code_switch": "Thai; Carbs Backloading / insulin English",
+      "why_worked": "INFERENCE: a 'forbidden formula that sounds too good' tease + her own honest 'I tried it, it didn't last' verdict reads as a trustworthy field report, not a sales pitch."
+    },
+    {
+      "shortCode": "DA0lxhpsw0z",
+      "views": 98375,
+      "durationSec": 54.233,
+      "hook_verbatim": "นี่คือโค้กกลิ่นโอรีโอ้ และนี่คือโอรีโอ้กลิ่นโค้ก คุกกี้รสโคล่ามันจะเข้ากันเหรอ?",
+      "hook_type": "novelty-product reveal + 'will this even work?'",
+      "beats": [
+        "Holds up two novelty products; poses a will-it-work question",
+        "Detours into a marketing lesson (Brand Collaboration, influencer hype cycle)",
+        "Self-aware meta: 'I'm literally a victim — I bought it to make this video'",
+        "Live taste-test with scores (7 / 8.5 / 10 for the original)"
+      ],
+      "gems": [
+        "มานี่เลย จะเล่าให้ฟัง",
+        "ไม่น่าเชื่อว่าผมอาจจะต้องจ่ายตังค์ซื้อ...แล้วก็ทำคลิปเล่า เพราะเรารู้ไงว่าทำคลิปไปแล้วมีคนรอดู"
+      ],
+      "devices": [
+        {"name": "novelty-prop reveal", "evidence": "นี่คือโค้กกลิ่นโอรีโอ้ และนี่คือโอรีโอ้กลิ่นโค้ก"},
+        {"name": "lesson-inside-the-gimmick (marketing aside)", "evidence": "เขาเรียกว่า Brand Collaboration"},
+        {"name": "self-aware victim meta", "evidence": "เมื่อผมตกเป็นเหยื่อ"},
+        {"name": "live-rating payoff", "evidence": "อันนี้ให้แค่ 7 คะแนน แต่อันนี้ให้ 8.5"}
+      ],
+      "code_switch": "Thai; Brand Collaboration / Influencer / after-taste English",
+      "why_worked": "INFERENCE: trend-jacking a viral product + slipping in a marketing lesson + transparent 'I'm the sucker who bought it' meta keeps it honest and fun."
+    },
+    {
+      "shortCode": "C7q4ugWpsG_",
+      "views": 89429,
+      "durationSec": 41.766,
+      "hook_verbatim": "In Thailand, we say kluay tod, not khuay tod. Kluay tod means deep-fried banana, and khuay tod means deep-fried penis.",
+      "hook_type": "English cold-open + taboo-pun shock (tonal language gag)",
+      "beats": [
+        "Whole-reel English aimed at tourists/learners",
+        "Risqué tonal pun as the attention grab (banana vs penis)",
+        "Pivots to a genuine street-food guide",
+        "Practical tips (coconut, avoid dark oil) + follow CTA"
+      ],
+      "gems": [
+        "Kluay Todd NOT KUY TODD!",
+        "are just one TONE away... so say it right",
+        "Follow for more."
+      ],
+      "devices": [
+        {"name": "taboo-pun shock hook", "evidence": "khuay tod means deep-fried penis. So make sure you say it right."},
+        {"name": "language-teaching utility", "evidence": "In Thai Language, banana and eggplant are just one TONE away"},
+        {"name": "follow CTA", "evidence": "Follow for more."}
+      ],
+      "code_switch": "WHOLE-REEL English (tourist-targeted, FriendsInBangkok series); Thai food terms romanized",
+      "why_worked": "INFERENCE: a cheeky taboo pun is inherently shareable, and full-English targets a different (tourist/learner) audience than her Thai feed."
+    },
+    {
+      "shortCode": "C_ac0Xqu8n1",
+      "views": 88419,
+      "durationSec": 56.7,
+      "hook_verbatim": "ถ้าอยากเพิ่มพละกำลังต้องกินโปรตีนเยอะๆ จริงป่ะ? คือในเมื่อโปรตีนมันช่วยเสริมสร้างกล้ามเนื้อ มันก็ควรจะช่วยเพิ่มพละกำลังดีนี่แหละ",
+      "hook_type": "voice-the-logical-assumption then test it",
+      "beats": [
+        "States the seemingly-logical assumption out loud (protein → strength)",
+        "Signature invite",
+        "Cites a meta-analysis of 82 studies, 2x2 design",
+        "Result: protein alone doesn't add strength; only with training",
+        "Specifies the threshold (1.5g/kg) and stresses programming over protein"
+      ],
+      "gems": [
+        "เดี๋ยวเล่าให้ฟัง",
+        "ไม่แปลกใจถูกป่ะ?"
+      ],
+      "devices": [
+        {"name": "steel-man the assumption first", "evidence": "ในเมื่อโปรตีนมันช่วยเสริมสร้างกล้ามเนื้อ มันก็ควรจะช่วยเพิ่มพละกำลัง"},
+        {"name": "meta-analysis authority", "evidence": "งานวิจัยใหม่ที่รวบรวมผลของงานวิจัยของ 82 ชิ้น"},
+        {"name": "correct-the-overgeneralization", "evidence": "โปรตีนมันไม่ใช่สารอาหารที่ให้พลังงานเราไปยกเวทย์หนักๆ"}
+      ],
+      "code_switch": "Thai; weight-training English",
+      "why_worked": "INFERENCE: voicing the viewer's own intuition before testing it makes the correction feel collaborative, not condescending."
+    },
+    {
+      "shortCode": "C-SXvmzoFLW",
+      "views": 85932,
+      "durationSec": 54.7,
+      "hook_verbatim": "Water fasting is actually dangerous? มา นี่เลยเดี๋ยวจะเล่าให้ฟัง",
+      "hook_type": "bilingual hook (mirror of the earlier pro-fasting reel, now flipped to danger)",
+      "beats": [
+        "Same English→Thai hook structure but the opposite valence (dangerous)",
+        "Sets the scene (3 days water only)",
+        "Aggregates human studies + doctor monitoring",
+        "Honest both-sides: it works for weight/BP BUT muscle loss, headaches, insulin resistance, 46% dropout",
+        "Sardonic close: 'โตโตก็แล้วไปคิดกันเอง' (you're grown, decide yourself)"
+      ],
+      "gems": [
+        "มา นี่เลยเดี๋ยวจะเล่าให้ฟัง",
+        "แต่อย่าไปบอกใครนะว่าน้ำหนักที่ลดไปส่วนใหญ่เป็นกล้ามเนื้อ",
+        "โตโตก็แล้วไปคิดกันเอง"
+      ],
+      "devices": [
+        {"name": "bilingual hook", "evidence": "Water fasting is actually dangerous?"},
+        {"name": "secret-aside ('don't tell anyone')", "evidence": "อย่าไปบอกใครนะว่าน้ำหนักที่ลดไปส่วนใหญ่เป็นกล้ามเนื้อ"},
+        {"name": "you're-an-adult-decide close", "evidence": "โตโตก็แล้วไปคิดกันเอง"},
+        {"name": "dataset honesty (dropout rate)", "evidence": "สูตรนี้มันมี drop out rate ถึง 46%"}
+      ],
+      "code_switch": "English→Thai hook; fasting terms English",
+      "why_worked": "INFERENCE: this is the dark twin of her pro-fasting reel — running both sides as a saga gives the series longevity and rewards followers."
+    },
+    {
+      "shortCode": "C6Yms29pNUA",
+      "views": 78392,
+      "durationSec": 56.133,
+      "hook_verbatim": "นอกจากเมริง อีกสิ่งที่คนกลัวจากหวานเทียม คือมันไปทำลายแบคทีวีอดีในลำไส้ของเรา ชิบหายแล้วจริงป่ะเนี่ย",
+      "hook_type": "added-fear + self-interrupting panic ('ชิบหายแล้วจริงป่ะเนี่ย')",
+      "beats": [
+        "Stacks a second fear about sweeteners (gut bacteria)",
+        "Mock-panics on the viewer's behalf",
+        "Signature invite",
+        "Critiques alarmist news headlines vs the actual study (59 people, 40 days)",
+        "Result: stevia didn't harm gut; mild weight benefit",
+        "Names study limits (one sweetener, no no-sweet control)",
+        "Share CTA praising her own content ('กระชับและแฟร์ๆ')"
+      ],
+      "gems": [
+        "ชิบหายแล้วจริงป่ะเนี่ย",
+        "มานี่เลยเดี๋ยวจะเล่าให้ฟัง",
+        "ถ้าชอบคอนเทนต์สรุปงานวิจัยกระชับและแฟร์ๆแบบนี้ ช่วยกันกดแชร์"
+      ],
+      "devices": [
+        {"name": "self-interrupting mock-panic", "evidence": "ชิบหายแล้วจริงป่ะเนี่ย"},
+        {"name": "media-vs-study literacy", "evidence": "ปัญหาของข่าวนี้คือมันมาจากงานวิจัยที่ไม่ได้มีการสุมและควบคุม"},
+        {"name": "self-branding share CTA", "evidence": "คอนเทนต์สรุปงานวิจัยกระชับและแฟร์ๆแบบนี้"}
+      ],
+      "code_switch": "Thai; stevia English",
+      "why_worked": "INFERENCE: mock-panicking with the viewer ('ชิบหายแล้ว') is comic relief that lowers defenses before the calm debunk."
+    },
+    {
+      "shortCode": "C6xUORIIcLE",
+      "views": 76495,
+      "durationSec": 58.766,
+      "hook_verbatim": "ทุกคนที่ดูแลพุชนาการต้องเคยได้ยินคำนี้ แดกๆไปเถอะ เดี๋ยวก็ตายหาแล้ว เราควรรู้สึกยังไงดี",
+      "hook_type": "quote-the-heckler + 'how should we feel about it?'",
+      "beats": [
+        "Opens by quoting the exact jeer health-conscious people get ('just eat, you'll die anyway')",
+        "Validates the annoyance, asks how to feel",
+        "Signature invite",
+        "Acknowledges the contradictory gurus + the 'people who ate carelessly lived to 100' anecdote",
+        "Statistical reframe: those are outliers; don't use them as an excuse",
+        "Empowering close: it's about your perspective and taking action"
+      ],
+      "gems": [
+        "แดกๆไปเถอะ เดี๋ยวก็ตายหาแล้ว",
+        "สรุปแม่งแดกอะไรกินไม่ได้สักอย่าง",
+        "อย่าเอาสถิติส่วนน้อยมาเป็นข้ออ้าง"
+      ],
+      "devices": [
+        {"name": "quote-the-heckler relatability", "evidence": "แดกๆไปเถอะ เดี๋ยวก็ตายหาแล้ว"},
+        {"name": "outlier-statistics reframe", "evidence": "เรียกว่า outlier อย่าเอาสถิติส่วนน้อยมาเป็นข้ออ้าง"},
+        {"name": "tag-someone caption trigger", "evidence": "TAG แก๊งคนที่ต้องเคยโดนแซะแบบนี้"}
+      ],
+      "code_switch": "Thai with heavy slang (แดก, ตายห่า, แม่ง); outlier English",
+      "why_worked": "INFERENCE: quoting a sting everyone has heard ('just eat, you'll die anyway') is instant in-group bonding; the tag-prompt weaponizes shared grievance."
+    },
+    {
+      "shortCode": "DBqpTW7P7Am",
+      "views": 60816,
+      "durationSec": 89.733,
+      "hook_verbatim": "ถ้าพูดว่าความเชื่อที่บอกว่าอายุเกิน 30 แล้วสร้างกล้ามไม่ได้เป็นแค่ข้ออ้าง พูดอย่างนี้ต้องมีคนทริกเกอร์เยอะแน่ๆเลย",
+      "hook_type": "it's-just-an-excuse confrontation + predict-the-trigger",
+      "beats": [
+        "Reframes a common belief as a mere excuse → predicts backlash",
+        "Signature invite",
+        "Anecdote: a 30-year-old told him he's 'too old' → comic disbelief ('อายุไวหนูของเองเพิ่งจะเริ่ม')",
+        "Cites the 2021 study people misread, then corrects: it's not age, it's inflammation/obesity/stress",
+        "Names the real concept (Anabolic Resistance)",
+        "3 actionable defenses + tough-love close ('เลิกโทษอายุ')"
+      ],
+      "gems": [
+        "พูดอย่างนี้ต้องมีคนทริกเกอร์เยอะแน่ๆเลย",
+        "ฮะ ชิบหายละ อายุไวหนูของเองเพิ่งจะเริ่มเองนะครับ",
+        "ขอร้องแล้วครับ เลิกโทษอายุแล้วมาโฟกัสสิ่งที่เราทำได้ดีกว่า"
+      ],
+      "devices": [
+        {"name": "it's-an-excuse confrontation", "evidence": "เป็นแค่ข้ออ้าง"},
+        {"name": "predict-the-trigger", "evidence": "ต้องมีคนทริกเกอร์เยอะแน่ๆเลย"},
+        {"name": "comic-incredulity anecdote", "evidence": "ฮะ ชิบหายละ อายุไวหนูของเองเพิ่งจะเริ่ม"},
+        {"name": "tough-love plea close", "evidence": "เลิกโทษอายุแล้วมาโฟกัสสิ่งที่เราทำได้"}
+      ],
+      "code_switch": "Thai; Anabolic Resistance English",
+      "why_worked": "INFERENCE: confronting a self-limiting excuse with a funny real anecdote + a named mechanism gives both emotional kick and credibility."
+    },
+    {
+      "shortCode": "C8qRe1zsBHl",
+      "views": 37230,
+      "durationSec": 58.933,
+      "hook_verbatim": "เป็น People Pleaser ลองมาดูวิธีการแก้กัน พอแรกต้องรู้ตัวก่อนเลยว่าเราเป็น People Pleaser กับใครบ้าง",
+      "hook_type": "solution-sequel (the 'how to fix it' follow-up to the diagnostic reel)",
+      "beats": [
+        "Positions as the fix-it sequel to the people-pleaser checklist reel",
+        "Four numbered steps (self-first, draw boundaries, practice refusal, speak your mind politely)",
+        "Concrete scripts (decline with a real reason + polite particle)",
+        "Reframe: people respect those with a 'backbone', not yes-men"
+      ],
+      "gems": [
+        "คนแรกที่เราควรจะเอาใจคือตัวเองก่อน",
+        "ฝึกปฏิเสธด้วยข้อเทศจริงบวกหางเสียง",
+        "คนที่น่ารับถือคือคนที่มีกระดูกสลับและกล้าพูดในสิ่งที่ตัวเองคิด"
+      ],
+      "devices": [
+        {"name": "solution-sequel structure", "evidence": "ลองมาดูวิธีการแก้กัน"},
+        {"name": "numbered actionable steps", "evidence": "พอแรก...เพราะที่สอง...ข้อที่สาม...ข้อที่สี่"},
+        {"name": "give-the-exact-script", "evidence": "ถ้าคุณไม่ว่างก็บอกว่าไม่ว่างครับ"}
+      ],
+      "code_switch": "Thai; People Pleaser / Yes / Line English",
+      "why_worked": "INFERENCE: pairing a diagnostic reel with a solution reel builds a two-part funnel; the exact refusal scripts are saveable how-to."
+    }
+  ],
+  "synthesis": {
+    "signature_lexicon": {
+      "มานี่เลย / มานี่เลยเดี๋ยวเล่าให้ฟัง": "~22 reels — her single most-defining invitation; a warm 'come here, let me tell you' that turns a lecture into a personal aside. Variants: 'มานี่เลยเดี๋ยวทำให้ดู' (demo), 'มานี่เลยจะวิค้อให้ฟัง'.",
+      "ชิบหายแล้ว / ชห": "~7 reels as spoken comic panic ('ชิบหายแล้วแดกอะไรไม่ได้ทุกอย่าง'; 'ชิบหายละ ต้องมีตอนต่อ') and as a caption comment-keyword ('เม้นมาว่า ชห').",
+      "ตห": "~3 reels — comment-keyword bait spelled out ('ดูจบแล้วเม้นมาว่า ตห'), an in-joke shorthand the #แก๊งอ่านจบ community shares.",
+      "ขอร้องเถอะครับ / ขอร้องนะครับ": "~5 reels — her plea-close ('ขอร้องเถอะครับ อย่าทำให้วงการ...น่ากลัว'; 'เลิกกระแดกกลัว...'), signaling exasperated care.",
+      "เดี๋ยวก่อน / แต่เดี๋ยวก่อน": "~6 reels — the pivot word that introduces the twist or the caveat right after she's built belief.",
+      "อย่าไปบอกใครนะว่า...": "~3 reels — the 'whisper a secret' device that flags the gotcha (funding source, mouse study, muscle loss) as forbidden knowledge.",
+      "ต้องมีคนทริกเกอร์/เกลียดคลิปนี้แน่ๆ": "~7 reels — predict-the-backlash preframe; she announces who will hate the reel before delivering it.",
+      "แดก / แม่ง / เห่อหมอย / กระแดก": "~5 reels — rough Thai slang used as punchlines ('อย่าเห่อหมอย', 'สรุปแม่งแดกอะไรกินไม่ได้สักอย่าง') for comic bluntness.",
+      "ลื้อ / อาม่า / อาอี๊": "1 reel (C6cyJkKpHhF) — Teochew dialect family-shaming for hyper-Thai-Chinese relatability.",
+      "REQUESTED BY / #แก๊งอ่านจบ": "~8 reels — community social-proof tags in captions (lists of @handles) that signal the topic was demanded by followers.",
+      "เราโตกันแล้ว / โตโตก็แล้วไปคิดกันเอง": "~2 reels — adult-to-adult respect close that grants the viewer autonomy.",
+      "CK / ซีเค": "~6 reels — she addresses an on-camera guest/host by initial, using their real eating times or schedule as a live demo prop."
+    },
+    "hook_taxonomy": [
+      {
+        "name": "Call-out-the-hater preframe",
+        "description": "Names the exact group who will hate/be-triggered by the reel BEFORE delivering the claim, creating tribal tension and pre-loading the comment war.",
+        "examples": ["C-2a5ZTPmqK", "C-m8-IvK8JC", "C9e4Ot3Jp_T", "DBqpTW7P7Am", "DAFrUlnS9K4"]
+      },
+      {
+        "name": "Signature invite cold-open (มานี่เลย)",
+        "description": "Poses a question or scenario then immediately says 'มานี่เลยเดี๋ยวเล่าให้ฟัง' — converts a lecture into an intimate aside within the first 5 seconds.",
+        "examples": ["C5VslIUp2KC", "C5QkCFYJp-I", "C7QNVhSpy4W", "C66JKrNpZqi", "C7K_sFkhm2h"]
+      },
+      {
+        "name": "Not-what-you-think / negate-the-obvious",
+        "description": "States the expected answer/move and removes it ('the first thing isn't lifting heavy'; 'the answer isn't what you think'), opening a curiosity gap.",
+        "examples": ["C5N-8wTp3CC", "C4vPrEnJATB", "C7jS2cZprfX"]
+      },
+      {
+        "name": "Stat-shock / 90%-of-people",
+        "description": "Opens with a round authority statistic that sorts the viewer into the wrong-majority, prompting 'am I one of them?'.",
+        "examples": ["C7jS2cZprfX", "C4vPrEnJATB"]
+      },
+      {
+        "name": "Bilingual / foreign-language hook",
+        "description": "The hook itself is the code-switch: an English (or Spanish) fragment that flips to Thai mid-sentence, or a whole-reel foreign-language stunt.",
+        "examples": ["C-C6_GVPdPk", "C-SXvmzoFLW", "C7-oZS5JpO1", "C7q4ugWpsG_", "DAmx5uiy1rm"]
+      },
+      {
+        "name": "Self-diagnostic quiz / checklist",
+        "description": "Reframes the whole reel as a test the viewer takes on themselves ('how many do you tick?'), making it self-referential and tag-able.",
+        "examples": ["C8maV9RS7t8", "C8qRe1zsBHl"]
+      },
+      {
+        "name": "Quote-the-heckler / ventriloquized opinion",
+        "description": "Opens by voicing a jeer or a divisive take ('just eat, you'll die anyway'; 'kids these days are soft') that's either a shared sting or a bait, then subverts it.",
+        "examples": ["C6xUORIIcLE", "DCOoOeJim65"]
+      },
+      {
+        "name": "Frank-confession contrarian",
+        "description": "'ถ้าพูดตรงๆ / honestly I don't think X matters' — a personal spicy stance backed by autobiography.",
+        "examples": ["DCyvMboS3Eg", "DAFrUlnS9K4"]
+      },
+      {
+        "name": "Third-party / guest-asks-the-question frame",
+        "description": "An off-camera host or on-camera guest poses the question to her, outsourcing the bragging and creating a peer-mentor texture.",
+        "examples": ["C5GM0JqJNqc", "C7a5c62p_Ct", "DAFrUlnS9K4", "DAZ9_wyygpR"]
+      },
+      {
+        "name": "There's-something-scarier-than-X + prop tease",
+        "description": "Dethrones the usual villain, crowns a scarier one, and withholds the reveal behind a held-up prop.",
+        "examples": ["C_-jqnxMimx", "DAqUQmaPugC"]
+      },
+      {
+        "name": "Scare-headline ride-then-debunk",
+        "description": "Leads with the alarming viral claim at peak virality, signals a twist, then dismantles it point by point — media-literacy as content.",
+        "examples": ["C4vPrEnJATB", "C6Yms29pNUA"]
+      },
+      {
+        "name": "Second-person scene-set ('imagine you are...')",
+        "description": "Drops the viewer into a recognizable emotional scene (guilt about durian, worry about late training) in 2nd person.",
+        "examples": ["C66JKrNpZqi", "C7eLAGYvI1W"]
+      }
+    ],
+    "psych_devices_ranked": [
+      {"device": "Signature invite (มานี่เลยเดี๋ยวเล่าให้ฟัง)", "approx_reels": 22, "note": "The connective tissue of her whole format; converts every topic into an intimate aside."},
+      {"device": "Predict-the-backlash / call-out-the-hater", "approx_reels": 9, "note": "Clusters heavily in her highest-view reels (#3, #7); the tribal tension is a comment engine."},
+      {"device": "The twist / 'เดี๋ยวก่อน' pivot + caveat", "approx_reels": 12, "note": "She builds belief, then complicates it; the structural signature that makes her feel fair, not preachy."},
+      {"device": "Authority-via-research (cites real studies, names flaws)", "approx_reels": 16, "note": "Citations in caption + on-screen; but she equally trains viewers to DISTRUST studies (funding, mice, survey bias)."},
+      {"device": "Comic mock-panic / self-deprecation (ชิบหายแล้ว)", "approx_reels": 8, "note": "Lowers defenses after a scary claim; prevents doom-fatigue and reads as human."},
+      {"device": "Self-undercutting / whisper-a-secret gotcha (อย่าไปบอกใครนะว่า...)", "approx_reels": 5, "note": "She debunks the very evidence she just presented — double-twist that flatters viewer intelligence."},
+      {"device": "Permission-granting / dignity close (เราโตกันแล้ว)", "approx_reels": 6, "note": "Resolves guilt and grants autonomy; emotional payoff that drives saves."},
+      {"device": "Comment-keyword bait (ตห / ชห / เป็ด / ลอง)", "approx_reels": 7, "note": "Manufactured comment ritual tied to #แก๊งอ่านจบ identity."},
+      {"device": "REQUESTED BY social proof", "approx_reels": 8, "note": "Frames the reel as audience-demanded, not self-promoting."},
+      {"device": "Shock-visual prop demo (47 sugar cubes, salad build)", "approx_reels": 5, "note": "Makes abstract numbers physically undeniable; strong in the #1 and กินเจ reels."},
+      {"device": "Creator-vulnerability confession", "approx_reels": 3, "note": "Admits her own self-doubt / being a 'victim' — parasocial bonding."},
+      {"device": "Live socratic quiz of a guest", "approx_reels": 5, "note": "Uses the guest's real schedule/answers as a demonstrable proof prop."}
+    ],
+    "code_switch_pattern": "Three distinct modes. (1) LOANWORD-DEFAULT: in standard Thai reels she drops English fitness/science terms untranslated (anabolic, observational study, correlation, glycemic index, Brand Collaboration) — and even verbs Thai-style ('ไม่แมทเทอร์นะ'). (2) BILINGUAL HOOK: the hook sentence flips English→Thai mid-line ('Water fasting is actually ดีต่อสุขภาพ?'), used as the attention device itself — and she runs the SAME hook shape twice with opposite valence (C-C6 'healthy?' vs C-SXv 'dangerous?'). (3) WHOLE-REEL FOREIGN: occasional full English (kluay-tod tourist gag) or full Spanish (helping tourists) reels under the FriendsInBangkok banner, targeting a different audience entirely, with the imperfection ('งูๆปลาๆ') framed as the point. English captions ('@fassai thought on...') also signal a more candid, off-the-cuff register.",
+    "format_families": [
+      {
+        "name": "The Myth-Debunk Saga",
+        "description": "Names a widely-held belief or scary headline, walks through real research, then twists — often UNDERcutting her own evidence (funding, mice, survey bias). Frequently serialized with a cliffhanger to a 'ตอนต่อ' and a comment-keyword. Her core engine.",
+        "examples": ["C-2a5ZTPmqK", "C4vPrEnJATB", "C9M3FMhPeLk", "C-C6_GVPdPk", "C-SXvmzoFLW", "C6Yms29pNUA", "C7QNVhSpy4W", "C8b7JPBSDpC"]
+      },
+      {
+        "name": "Emotional-Permission / Anti-Guilt",
+        "description": "Less data, more feeling. Surfaces a guilt or insecurity the viewer carries (durian guilt, sugar-cutting irritability, 'just eat you'll die anyway'), validates it, and grants permission/dignity. Closes with 'เราโตกันแล้ว' energy.",
+        "examples": ["C66JKrNpZqi", "C7K_sFkhm2h", "C6xUORIIcLE", "C4raN9GJafM"]
+      },
+      {
+        "name": "Self-Diagnostic / Checklist + Solution Sequel",
+        "description": "Turns the reel into a test the viewer scores on themselves, then pairs it with a 'how to fix it' sequel. Self-referential, tag-able, two-part funnel. Topic-agnostic.",
+        "examples": ["C8maV9RS7t8", "C8qRe1zsBHl", "C6cyJkKpHhF"]
+      },
+      {
+        "name": "Conversational Two-Hander (guest/host)",
+        "description": "Casual chat where a guest or host asks HER the question. Peer-mentor texture, bloopers and tangents left in, slang and chaos. Often used for the off-fitness / career / meta topics.",
+        "examples": ["C5GM0JqJNqc", "C7a5c62p_Ct", "DAFrUlnS9K4", "DAZ9_wyygpR", "DAmx5uiy1rm"]
+      },
+      {
+        "name": "Live Demo / Prop-Driven",
+        "description": "Builds or reveals something on camera — a recipe, a sugar-cube tower, a novelty product taste-test. The physical object IS the argument. High save/share.",
+        "examples": ["DACus4Ws4Vw", "DAqUQmaPugC", "DA0lxhpsw0z", "DBJLn2nMvE0"]
+      },
+      {
+        "name": "Spectacle / Stunt",
+        "description": "Pure watchable physical stakes (30-min ice bath) or a language stunt (broken Spanish helping tourists, taboo pun), often with an honest 'this is for content' disclaimer.",
+        "examples": ["DATGEiayqNk", "C7-oZS5JpO1", "C7q4ugWpsG_"]
+      },
+      {
+        "name": "Mindset / Self-Development Essay",
+        "description": "A single reflective thesis on life (self-doubt, specialist vs generalist, university is overrated, kids-these-days). Often anaphoric or anecdote-led, with a coined-term payoff.",
+        "examples": ["C6m8DqhJjuP", "C4raN9GJafM", "DCyvMboS3Eg", "DCOoOeJim65", "C6cyJkKpHhF"]
+      }
+    ],
+    "voice_fingerprint": [
+      "The invitation is the brand: 'มานี่เลยเดี๋ยวเล่าให้ฟัง' converts every lecture into a one-on-one aside — she pulls you close before she teaches.",
+      "Fair-but-spicy: she builds belief, then pivots with 'เดี๋ยวก่อน' to complicate it, and will undercut her OWN evidence — she'd rather you be a skeptic than a fan.",
+      "Predicts her own backlash out loud ('ต้องมีคนทริกเกอร์แน่ๆ') — antagonism is a feature, staged before the claim even lands.",
+      "Comic register as a pressure valve: drops 'ชิบหายแล้ว' and rough slang (แดก, แม่ง, เห่อหมอย) right after a scary fact, so the content never tips into fear-guru.",
+      "Conspiratorial intimacy: 'อย่าไปบอกใครนะว่า...' makes the viewer a confidant who's been let in on the trick.",
+      "Adult-to-adult, anti-shame: closes by granting autonomy ('เราโตกันแล้ว', 'โตโตก็แล้วไปคิดกันเอง') instead of issuing rules.",
+      "Code-switches fluidly as texture, not flex — English/loanwords for precision, occasional whole-reel foreign-language stunts framed by their own imperfection ('งูๆปลาๆ').",
+      "Community-summoned: REQUESTED BY lists, #แก๊งอ่านจบ, and comment-keyword rituals (ตห/ชห/เป็ด) make the audience feel like co-authors, not viewers."
+    ],
+    "transfer_notes": {
+      "Myth-Debunk Saga": "Name a branding/content belief ('you need to post daily', 'go viral or it's worthless'), walk the 'evidence', then twist — and undercut the very case study you cited. Serialize with a 'ตอนต่อ' cliffhanger + a comment-keyword.",
+      "Call-out-the-hater preframe": "Open Content Clinic reels with 'this video will trigger every agency that charges 50k for a logo' — predict the backlash before the claim to pre-load the comment war.",
+      "Signature invite (มานี่เลย)": "Keep it verbatim. 'มานี่เลยเดี๋ยวเล่าให้ฟัง' should front-load any teaching reel about positioning, hooks, or storytelling — the warmth transfers untouched.",
+      "Self-Diagnostic / Checklist": "'คุณเป็นแบรนด์ที่ลูกค้าจำไม่ได้กี่ข้อ?' — 8 signs your content has no voice, scored at the end, paired with a 'วิธีแก้' sequel. Topic swaps cleanly, format is identical.",
+      "Emotional-Permission / Anti-Guilt": "Surface the creator's guilt ('you feel fake promoting yourself', 'you think your story is boring') and grant permission with 'เราโตกันแล้ว' energy — no data required, pure resonance.",
+      "Conversational Two-Hander": "Have a client or peer ask YOU the branding question on camera; answer as mentor with bloopers left in. Best vehicle for spicy meta opinions about the industry.",
+      "Live Demo / Prop-Driven": "Make the abstract physical — rebuild a weak caption into a strong one live, or stack 'every cliché hook' on cards and knock them down. The object becomes the argument.",
+      "Stat-shock hook": "'90% ของคอนเทนต์ตายเพราะ 3 วิแรก' — a round stat that sorts the viewer into the wrong-majority works for any teaching niche.",
+      "Bilingual hook": "'Your branding is actually... ผิดตั้งแต่แรก?' — the English→Thai flip as the attention device carries straight over to branding topics.",
+      "Frank-confession contrarian": "'ถ้าพูดตรงๆ ผมว่า logo ไม่สำคัญขนาดนั้น' backed by a real story — the autobiographical proof is what licenses the spicy take.",
+      "Whisper-a-secret gotcha": "After citing a 'successful' brand case, drop 'อย่าไปบอกใครนะว่าเขาจ้าง KOL ทั้งแคมเปญ' — the forbidden-knowledge reveal flatters the viewer.",
+      "Comment-keyword ritual": "Invent a Content-Clinic in-joke keyword (the equivalent of ตห/ชห) and seed it in captions to manufacture the comment ritual and community identity."
+    }
+  }
+}
